@@ -19,7 +19,7 @@
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/heysaiyad/](https://www.linkedin.com/in/heysaiyad/)
 
-- ⚡ Fun fact **I spend almost 3 hours listening to music every day.**
+- ⚡ Fun fact **When I’m not coding, you’ll find me exploring new AI trends, reading about startups, or experimenting with new productivity hacks.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
