@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="169" height="38" viewBox="0 0 169 38" role="img" aria-label="skillupbihar.in">
+<title>skillupbihar.in</title>
+<style>
+  .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace; }
+  
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+
+<rect x="0.5" y="0.5" width="168" height="37" rx="19" fill="#0B0E13" stroke="#1F2732"/>
+<circle cx="21" cy="19" r="4" fill="#5EEAD4"/>
+<text x="34" y="24" class="sans" font-size="14" font-weight="600" fill="#E8EDF2">skillupbihar.in</text>
+<text x="153" y="24" text-anchor="end" class="sans" font-size="13" fill="#8A96A3">↗</text>
+
+</svg>
