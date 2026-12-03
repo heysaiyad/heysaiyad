@@ -1,35 +1,40 @@
-<h1 align="center">Hi 👋, I'm Md Saiyad Ali</h1>
-<h3 align="center">A Software Engineer with a passion for building impactful products and solving challenging problems.</h3>
+# Md Saiyad Ali
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=heysaiyad&label=Profile%20views&color=0e75b6&style=flat" alt="heysaiyad" /> </p>
+**Founding AI-First Engineer at [CrowAI](https://crowai.co)** · Mumbai, India
 
-- 🔭 I’m currently working on **An'Interview Tracker' npm package and contributing to real-world projects at Jumbaya**
+I build AI that real customers pay for, and I spend most of my time making it dependable and cheap enough to run.
 
-- 🌱 I’m currently learning **Hands-on development with Next.js, Redux Toolkit, and various UI libraries**
+At CrowAI we make A/B testing easy for e-commerce and SaaS teams: our AI suggests what to test, builds the new version of the page, and runs the test. I joined in 2025 as one of the first three engineers, before there was any code. I built most of the product end to end, and now I lead the AI work.
 
-- 🤝 I’m looking for help with **Open Source**
+### What I've built at CrowAI
 
-- 👨‍💻 All of my projects are available at [github.com/heysaiyad]
+- **The AI platform.** I designed the architecture that every AI feature in the product runs on, and I set the standards those features ship with.
+- **An agent that builds test variants on live websites.** It makes the requested change on the customer's real page, checks the result, and saves it.
+- **The first AI page editor.** Marketers type "make this headline bigger" or draw on the page, and get a working version back, including AI-generated images and video.
+- **Reliability and cost.** About **5x lower cost per AI session**, plus a review of real usage that found and fixed failures nobody had noticed.
+- **The core product.** The A/B testing flow (targeting, traffic split, results, rolling out the winner), the GA4 integration and reporting, team roles and permissions, billing and usage limits, and the Chrome extension behind live previews.
 
-- 📝 I regularly write articles on [https://www.geeksforgeeks.org/user/heysaiyad/contributions/](https://www.geeksforgeeks.org/user/heysaiyad/contributions/)
+### Open source and side projects
 
-- 💬 Content Creator **Over 2 years of experience in technical content writing with 100+ articles published. Check out my contributions on GeeksforGeeks!**
+| Project | What it is |
+|---|---|
+| [**SkillUpBihar**](https://www.skillupbihar.in) | My own product, used by **~100K people a month**. Government job alerts, exam results and personal finance calculators for readers in Bihar and across India. Built with Next.js as a fully static site. |
+| [**rsc-shield**](https://github.com/heysaiyad/rsc-shield) | npm package that stops Next.js Server Actions and Server Components from leaking sensitive fields to the browser. [npm](https://www.npmjs.com/package/rsc-shield) |
+| [**dev-toolkit**](https://github.com/heysaiyad/dev-toolkit) | A set of browser-based developer tools. 69 forks and 400+ commits, most from Hacktoberfest contributors. [Live](https://heysaiyad.github.io/dev-toolkit/) |
+| [**StaySmart AI**](https://github.com/heysaiyad/StaySmart-AI) | Hotel recommendations from plain-language preferences, using Gemini. |
 
-- 📫 How to reach me **https://www.linkedin.com/in/heysaiyad/**
+### Before CrowAI
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/heysaiyad/](https://www.linkedin.com/in/heysaiyad/)
+- **Jumbaya** (2024–25): Software Engineer. Cut page load times by 25% by refactoring legacy modules, and built an AI fluency assessment tool.
+- **GeeksforGeeks**: wrote and published 100+ technical articles.
+- **Open source**: Mentor at Social Winter of Code, contributor to GirlScript Summer of Code, and Hacktoberfest participant.
 
-- ⚡ Fun fact **When I’m not coding, you’ll find me exploring new AI trends, reading about startups, or experimenting with new productivity hacks.**
+### Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/heysaiyad" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="heysaiyad" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/heysaiyad" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="heysaiyad" height="30" width="40" /></a>
-</p>
+TypeScript · React · Next.js · Node.js · Python · LLMs and AI agents · Chrome extensions · browser automation
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Get in touch
 
+Happy to talk about AI agents in production, A/B testing, or building a product from zero with a small team.
 
-
-<p>&nbsp;<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=heysaiyad&" alt="heysaiyad" /></p>
+[LinkedIn](https://www.linkedin.com/in/heysaiyad/)
